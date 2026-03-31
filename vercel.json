@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "app/api/search/route.ts": {
+      "maxDuration": 30
+    },
+    "app/api/financial/route.ts": {
+      "maxDuration": 30
+    },
+    "app/api/analyze/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
